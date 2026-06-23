@@ -1,0 +1,6 @@
+{
+  "name": "Betel Leaf Resort",
+  "description": "Premium luxury heritage resort management CRM with reservations desk, operations tracker, dynamic billing, and custom AI concierge insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

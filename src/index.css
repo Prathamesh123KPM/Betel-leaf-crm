@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Raleway:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Raleway", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Betel Leaf Green & Luxury Gold Theme Colors */
+  --color-brand-orange: #2e7d32; /* Vibrant leaf green from the logo */
+  --color-brand-brown: #133b2c;  /* Deep forest green from the logo leaves shadow */
+  --color-brand-cream: #f4f9f5;  /* Clean light sage cream background */
+  --color-brand-gold: #c5a880;   /* Luxury gold accent */
+  
+  --color-dark-surface: #f2f7f5;
+  --color-dark-card: #FFFFFF;
+}
+
+/* Custom Scrollbar for Luxury Grid */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #E8F0EC;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-brand-orange);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-brand-brown);
+}
+
+/* Hide scrollbar utility (for mobile horizontal scroll) */
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+
+/* Mobile Touch Improvements */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button, [role="button"] {
+  min-height: 36px;
+  touch-action: manipulation;
+}
+
+/* iOS safe-area insets for notched phones */
+@supports (padding: env(safe-area-inset-bottom)) {
+  nav.fixed.bottom-0 {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  main {
+    padding-bottom: calc(env(safe-area-inset-bottom) + 5rem);
+  }
+}
+
+/* Prevent overflow on small screens */
+body {
+  overflow-x: hidden;
+}
+
+/* Animations & Modern Clean Borders */
+.royal-border {
+  border: 1px solid rgba(13, 43, 33, 0.12);
+}
+
+.royal-border-hover:hover {
+  border-color: var(--color-brand-orange);
+}
+
+.royal-gradient {
+  background: linear-gradient(135deg, #f4f9f4 0%, #FFFFFF 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(to right, #0d2b21, #c5a880);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
